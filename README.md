@@ -32,7 +32,7 @@ The project uses CSV file handling to store records, allowing data to remain sav
 
 The project uses the following files:
 
-- `libtrack.py` – Main Python program containing the library management operations.
+- `Libtrack.py` – Main Python program containing the library management operations.
 - `books.csv` – Stores book records.
 - `loans.csv` – Stores book issue and return records.
 - `reservations.csv` – Stores reservation records.
