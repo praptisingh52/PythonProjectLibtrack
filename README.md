@@ -86,9 +86,5 @@ Through this project, I gained practical experience in Python programming and le
 Libtrack.py
 ```
 
-## 9. Author
 
-**Prapti Singh**
-
-B.Tech – Computer Science and Engineering
 
